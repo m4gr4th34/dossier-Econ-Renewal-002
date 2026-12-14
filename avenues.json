@@ -1,15 +1,309 @@
 {
-  "avenues": [
-    {"name": "PLACEHOLDER avenue A", "thesis": "One-line thesis — what this avenue is and why it's in play.", "status": "ESTABLISHED",     "forecast": null, "signpost": null,   "cites": ["REF1", "REF2"]},
-    {"name": "PLACEHOLDER avenue B", "thesis": "One-line thesis for an avenue with a central open question.",   "status": "OPEN-UNVERIFIED", "forecast": null, "signpost": null,   "cites": ["REF3"]},
-    {"name": "PLACEHOLDER avenue C", "thesis": "One-line thesis for an avenue you're making a forward bet on.",  "status": "FORECAST",        "forecast": 35,   "signpost": "2030", "cites": ["REF4"]},
-    {"name": "PLACEHOLDER avenue D", "thesis": "One-line thesis sourced only to an interested party / roadmap.", "status": "REPORTED",        "forecast": null, "signpost": null,   "cites": ["REF5"]}
-  ],
-  "checks": {
-    "_comment": "Single source of truth for the consistency-check RULES. Both index.html's console and verification/verify_numbers.py read these, so a threshold can never drift between the page and the verifier. Change a rule HERE and both sides enforce it on next run. (The check LOGIC is still written in each language — see AUTHORING.md — but the rules it enforces live only here.)",
-    "min_avenues": 1,
-    "forecast_signpost_required": true,
-    "forecast_pct_min": 0,
-    "forecast_pct_max": 100
+ "avenues": [
+  {
+   "name": "Trade raised income modestly; the China shock's losses were large and lasting",
+   "thesis": "Trade raises US real income by about 2% to 8% (Costinot and Rodríguez-Clare 2018). Chinese import competition cost 2.0 to 2.4 million US jobs over 1999–2011 (Acemoglu et al. 2016), and two decades on most of the loss had not been made up by other work in the same places (Autor, Dorn and Hanson 2021). Peer-reviewed; read as abstracts.",
+   "status": "OPEN-CAVEATED",
+   "forecast": null,
+   "signpost": null,
+   "cites": [
+    "costinot2018",
+    "acemoglu2016",
+    "adh2021"
+   ]
+  },
+  {
+   "name": "Market reform raised incomes, but late",
+   "thesis": "Countries that reformed suddenly and stayed reformed grew faster than synthetic twins for ten years (Grier and Grier 2021; their 16% figure is a worked illustration), while developing-country growth stagnated over 1980–98 despite reform (Easterly 2001). Privatised firms generally became more efficient (Megginson and Netter 2001). Peer-reviewed; read as abstracts.",
+   "status": "OPEN-CAVEATED",
+   "forecast": null,
+   "signpost": null,
+   "cites": [
+    "grier2021",
+    "easterly2001",
+    "megginson2001"
+   ]
+  },
+  {
+   "name": "Low-cash households spend most of a windfall",
+   "thesis": "Norwegian lottery winners with little cash spent close to all of a small prize within the year; liquid winners of large prizes spent a bit under half (Fagereng, Holm and Natvik 2021). Tax cuts for lower earners raised employment far more than cuts for the top 10% (Zidar 2019). Peer-reviewed; read as abstracts. This supports the spending half of the author's hypothesis at the level of households; it does not show that total output rises.",
+   "status": "OPEN-CAVEATED",
+   "forecast": null,
+   "signpost": null,
+   "cites": [
+    "fagereng2021",
+    "zidar2019",
+    "parker2013"
+   ]
+  },
+  {
+   "name": "Whether inequality slows growth depends on the method",
+   "thesis": "Within-country data link higher inequality to faster medium-run growth (Forbes 2000); a cross-country panel finds slower growth in poor countries and faster in rich ones (Barro 2000); a meta-analysis finds publication bias and, once corrected, a negative effect, larger in poorer countries (Neves, Afonso and Silva 2016). Peer-reviewed; read as abstracts.",
+   "status": "OPEN-CAVEATED",
+   "forecast": null,
+   "signpost": null,
+   "cites": [
+    "forbes2000",
+    "barro2000",
+    "neves2016"
+   ]
+  },
+  {
+   "name": "Cutting taxes on capital raised investment, by less than promised",
+   "thesis": "The 2017 corporate tax cut raised affected firms' investment by about 11% on a loose consensus of studies, long-run output by under 1% and wages by under $1,000 a worker, and cut corporate revenue by about 40% (Chodorow-Reich, Zidar and Zwick 2024). Wealth taxes mostly change reported wealth: a one-point cut raised Swiss reported wealth by at least 43% (Brülhart et al. 2022). Peer-reviewed; read as abstracts.",
+   "status": "OPEN-CAVEATED",
+   "forecast": null,
+   "signpost": null,
+   "cites": [
+    "crz2024",
+    "brulhart2022",
+    "ring2024"
+   ]
+  },
+  {
+   "name": "China's productivity growth fell by almost two-thirds after 2008",
+   "thesis": "From about 3.1% a year in 2000–09 to about 1.1% in 2010–19, as capital came to explain most growth (Brandt et al. 2022). Its firm subsidies went mostly to less productive firms (Branstetter, Li and Ren 2023), and shipbuilding subsidies of about 624 billion yuan returned about a quarter of that in domestic gross profit (Barwick, Kalouptsidi and Zahur 2025). Peer-reviewed; read as abstracts or the authors' summaries.",
+   "status": "OPEN-CAVEATED",
+   "forecast": null,
+   "signpost": null,
+   "cites": [
+    "brandt2022",
+    "branstetter2023",
+    "barwick2025"
+   ]
+  },
+  {
+   "name": "Concentration rose and superstar firms took share",
+   "thesis": "Sales concentration rose in most US industries and labour's share fell mainly as activity moved to high-profit firms (Autor et al. 2020). An estimate of markups rising from about 21% to 61% (De Loecker, Eeckhout and Unger 2020) is disputed on method (Basu 2019). Whether this is power or efficiency is not settled. Peer-reviewed; read as abstracts.",
+   "status": "OPEN-CAVEATED",
+   "forecast": null,
+   "signpost": null,
+   "cites": [
+    "autor2020",
+    "deloecker2020",
+    "basu2019"
+   ]
+  },
+  {
+   "name": "AI raises output on tasks; its economy-wide effect is unknown",
+   "thesis": "Controlled studies find gains of 14% for support agents (Brynjolfsson, Li and Raymond 2025) and 40% faster writing (Noy and Zhang 2023). The peer-reviewed macro estimate is small: at most about 0.07 points a year of extra productivity growth (Acemoglu 2025); higher estimates in the text come from a working paper and a bank note. Peer-reviewed; read as abstracts.",
+   "status": "OPEN-CAVEATED",
+   "forecast": null,
+   "signpost": null,
+   "cites": [
+    "brynjolfsson2025",
+    "noy2023",
+    "acemoglu2025"
+   ]
+  },
+  {
+   "name": "US productivity since 2019 runs above the 2007–19 pace",
+   "thesis": "2.3% a year from late 2019 to the third quarter of 2026 against 1.5% in 2007–19 (Bureau of Labor Statistics). Official statistics, revised often; the pandemic changed the mix of jobs, and the deeper measure has barely picked up (San Francisco Fed). The US also outgrew the euro area and Japan in real output per person in 2024–25 (IMF).",
+   "status": "REPORTED",
+   "forecast": null,
+   "signpost": null,
+   "cites": [
+    "bls2026",
+    "fernald2024",
+    "imf2026"
+   ]
+  },
+  {
+   "name": "The US has already left the pure market model",
+   "thesis": "Customs duties rose from 2.3% of imports in January 2025 to 7.1% in August 2026 (Penn Wharton Budget Model), and the government took stakes in about a dozen firms, including about 10% of Intel (press reports). No ex-post evaluation of either exists.",
+   "status": "REPORTED",
+   "forecast": null,
+   "signpost": null,
+   "cites": [
+    "pwbm2026",
+    "fp2026"
+   ]
+  },
+  {
+   "name": "China's growth and debt figures are contested",
+   "thesis": "Official 2025 growth 5.0% (National Bureau of Statistics) against 2.5–3.0% estimated by the Rhodium Group in December 2025, when the official figure through the third quarter was 5.2%; total non-financial debt about 304% of GDP in early 2026 against 133% at end-2008 (BIS; revised between data vintages). Statistics from interested or commercial sources; peer-reviewed studies find official figures both overstated and understated in different years.",
+   "status": "REPORTED",
+   "forecast": null,
+   "signpost": null,
+   "cites": [
+    "nbs2026",
+    "rhodium2025",
+    "bis2026"
+   ]
+  },
+  {
+   "name": "China's households consume an unusually small share",
+   "thesis": "About 39% of GDP against an OECD average of about 54% (Rhodium Group). The firm blames low and unequal household income; the ordinary reading is high saving in a fast-growing, ageing country with a thin safety net.",
+   "status": "REPORTED",
+   "forecast": null,
+   "signpost": null,
+   "cites": [
+    "rhodium2024"
+   ]
+  },
+  {
+   "name": "Saving at the top was matched by others' borrowing (working paper)",
+   "thesis": "US top-1% saving rose sharply without matching investment; its counterpart was borrowing by other households and government (Mian, Straub and Sufi). The match is partly an accounting identity, and ageing and asset prices also move measured saving. The effect of inequality on demand is small in a careful model (Auclert and Rognlie). Both are working papers.",
+   "status": "REPORTED",
+   "forecast": null,
+   "signpost": null,
+   "cites": [
+    "mian2020",
+    "auclert2018"
+   ]
+  },
+  {
+   "name": "The spending hypothesis",
+   "thesis": "The author's: (a) spreading income and wealth raises total spending; (b) wealth concentrated at the top holds back growth. Part (a) holds for cash-short households and is contested in size for the whole economy; part (b) has been measured only in parts, and the one direct test finds only politically connected billionaire wealth goes with slower growth. Ledger claim H1.",
+   "status": "OPEN-UNVERIFIED",
+   "forecast": null,
+   "signpost": null,
+   "cites": [
+    "alikhan2026",
+    "fagereng2021",
+    "auclert2018",
+    "bagchi2015"
+   ]
+  },
+  {
+   "name": "The instrument conjecture",
+   "thesis": "This dossier's conjecture, in two parts. A judgement: among mixed market economies and their proposed successors, no model as a whole can be shown most efficient with present evidence; the century's question is which instruments, in which industries, under what governance. A prediction that tests whether the US hybrid turn lasts, not whether it is efficient: in 2030 the effective tariff rate is above 4% and the government still holds at least three of its 2025–26 equity stakes. Two rivals, market-liberal and redistributive, fit the same facts. Ledger claim T1.",
+   "status": "OPEN-UNVERIFIED",
+   "forecast": null,
+   "signpost": null,
+   "cites": [
+    "juhasz2024",
+    "pwbm2026"
+   ]
+  },
+  {
+   "name": "F1 (proposed) — US productivity averages 2.0% or more from late 2019 to late 2030",
+   "thesis": "Average growth of nonfarm business output per hour from the fourth quarter of 2019 to the fourth quarter of 2030, from the BLS index in its first release for that quarter, is at least 2.0% a year. Drafted by AI; not yet adopted by the author.",
+   "status": "FORECAST",
+   "forecast": 50,
+   "signpost": "2031-03-31",
+   "cites": [
+    "bls2026"
+   ]
+  },
+  {
+   "name": "F2 (proposed) — China's household consumption stays below 45% of GDP in 2030",
+   "thesis": "In the World Bank's World Development Indicators, China's household final consumption expenditure is below 45% of GDP for 2030. Drafted by AI; not yet adopted by the author.",
+   "status": "FORECAST",
+   "forecast": 85,
+   "signpost": "2031-12-31",
+   "cites": [
+    "rhodium2024"
+   ]
+  },
+  {
+   "name": "F3 (proposed) — the US effective tariff rate stays above 4% in 2030",
+   "thesis": "The average effective tariff rate for calendar 2030, computed as the Penn Wharton Budget Model computes it (calculated duties before refunds over the customs value of imports, from USITC DataWeb), is above 4%. Drafted by AI; not yet adopted by the author.",
+   "status": "FORECAST",
+   "forecast": 60,
+   "signpost": "2031-05-31",
+   "cites": [
+    "pwbm2026"
+   ]
   }
+ ],
+ "checks": {
+  "_comment": "Single source of truth for the consistency-check RULES and the NUMERIC CLAIMS. Both index.html's console and verification/verify_numbers.py read this block. The 'numeric' list is declarative: each entry is the claim as it reads on the page, an arithmetic expression, and the interval the manuscript states. Both sides evaluate the same expression with the same small vocabulary (numbers, + - * / **, parentheses, and sqrt, exp, sin_deg, asin_deg, pi). The script checks the sums, not the inputs. Fail = fix the paper, never the interval.",
+  "min_avenues": 1,
+  "forecast_signpost_required": true,
+  "forecast_pct_min": 0,
+  "forecast_pct_max": 100,
+  "numeric": [
+   {
+    "label": "Reform: 16% over ten years is roughly 1.5% a year",
+    "expr": "(1.16 ** 0.1 - 1) * 100",
+    "lo": 1.45,
+    "hi": 1.55
+   },
+   {
+    "label": "Poverty: from about 2.0 billion to about 700 million is nearly two-thirds fewer people",
+    "expr": "(1 - 0.7 / 2.0) * 100",
+    "lo": 60,
+    "hi": 66.7
+   },
+   {
+    "label": "Inequality: 27 to 81 is three times the gap",
+    "expr": "81 / 27",
+    "lo": 3.0,
+    "hi": 3.0
+   },
+   {
+    "label": "China: TFP growth of 1.1% against 3.1% is a fall of almost two-thirds",
+    "expr": "(1 - 1.1 / 3.1) * 100",
+    "lo": 60,
+    "hi": 66.7
+   },
+   {
+    "label": "China: debt of 133% to 304% of GDP is a rise of 171 points",
+    "expr": "304 - 133",
+    "lo": 171,
+    "hi": 171
+   },
+   {
+    "label": "China: official 5.0% against 2.5% to 3.0% is 2 to 2.5 points lower (low end)",
+    "expr": "5.0 - 3.0",
+    "lo": 2.0,
+    "hi": 2.0
+   },
+   {
+    "label": "China: official 5.0% against 2.5% to 3.0% is 2 to 2.5 points lower (high end)",
+    "expr": "5.0 - 2.5",
+    "lo": 2.5,
+    "hi": 2.5
+   },
+   {
+    "label": "China: 153 of 624 billion yuan is about a quarter",
+    "expr": "153 / 624",
+    "lo": 0.23,
+    "hi": 0.27
+   },
+   {
+    "label": "China: household consumption 39% against 54% is a gap of 15 points",
+    "expr": "54 - 39",
+    "lo": 15,
+    "hi": 15
+   },
+   {
+    "label": "US: 2.3% against 1.5% a year over six and three-quarter years is about 5% more output per hour",
+    "expr": "((1.023 / 1.015) ** 6.75 - 1) * 100",
+    "lo": 5.0,
+    "hi": 5.9
+   },
+   {
+    "label": "US: Q4 2019 to Q3 2026 is 27 quarters, six and three-quarter years",
+    "expr": "27 / 4",
+    "lo": 6.75,
+    "hi": 6.75
+   },
+   {
+    "label": "US: a 7.1% tariff rate is roughly three times 2.3%",
+    "expr": "7.1 / 2.3",
+    "lo": 2.9,
+    "hi": 3.2
+   },
+   {
+    "label": "AI: 1.5 points against 0.07 is more than twentyfold",
+    "expr": "1.5 / 0.07",
+    "lo": 20,
+    "hi": 22
+   },
+   {
+    "label": "AI: 0.66% over ten years is about 0.07 points a year",
+    "expr": "(1.0066 ** 0.1 - 1) * 100",
+    "lo": 0.065,
+    "hi": 0.07
+   },
+   {
+    "label": "Forecast F1: after 2.3% a year for 6.75 years, about 1.5% a year for the next 4.25 averages 2.0% over eleven",
+    "expr": "((1.02 ** 11 / 1.023 ** 6.75) ** (1 / 4.25) - 1) * 100",
+    "lo": 1.45,
+    "hi": 1.55
+   }
+  ]
+ }
 }

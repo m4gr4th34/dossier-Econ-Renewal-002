@@ -1,28 +1,27 @@
 <!--edition
-eyebrow: An Open Dossier · <b>NNN</b>
-title: Audit Trail — @@TITLE@@
-byline: @@NAME@@ · companion verification record
+eyebrow: An Open Dossier · <b>Econ-Renewal-002</b>
+title: Audit Trail — New Rules for the Next Economy?
+byline: Irfan Ali-Khan · companion verification record
 active: dossier.html
 -->
 <!--slot:body-->
 <div class="statusbar">
-    <span class="chip"><span class="dot t"></span>avenues&nbsp;<b>N surveyed</b></span>
-    <span class="chip"><span class="dot v"></span>forecasts&nbsp;<b>N (all signposted)</b></span>
-    <span class="chip"><span class="dot g"></span>citations&nbsp;<b>N verified · N flagged</b></span>
-    <span class="chip"><span class="dot o"></span>red team&nbsp;<b>N resolved · N open</b></span>
+    <span class="chip"><span class="dot t"></span>claims&nbsp;<b>18 on the landscape · 110 in the ledger · 15 sums checked</b></span>
+    <span class="chip"><span class="dot v"></span>forecasts&nbsp;<b>3 (all signposted, none adopted)</b></span>
+    <span class="chip"><span class="dot g"></span>citations&nbsp;<b>0 verified · 46 flagged · 42 reported</b></span>
+    <span class="chip"><span class="dot o"></span>findings&nbsp;<b>36 resolved · 4 open</b></span>
   </div>
 
-<!-- ============================================================
-     SURVEY-shaped audit trail. For a survey the citation audit is
-     the centrepiece (most verification weight sits there, since
-     there is no single headline number), so it leads. Red-team
-     findings follow. The pipeline is unchanged machinery.
-     ============================================================ -->
+<section>
+  <div class="kicker coral">READ THIS FIRST</div>
+  <h2>What “verified” means on this page</h2>
+  <p class="lede">This chapter was researched, drafted and checked by an AI system in a single session on 14 December 2026. No human has reviewed any claim, and no person has opened any source. “Verified” below means that an automated reader fetched the document and reported that it says what the chapter says it says. “Flagged” means only an abstract, a summary page or a secondary copy was read; for most of the peer-reviewed papers here that is all that was read, so their ledger status is OPEN-CAVEATED, true as the abstract states it. “Read twice” means a second automated pass re-extracted the specific numbers the chapter uses. “Reported” covers everything that is not peer-reviewed: official statistics, working papers, research firms, books of argument, court outcomes relayed by the press, and the author's own earlier draft. Official statistics are listed as reported because they are not independently refereed and are revised, not because they are doubted. Here “peer-reviewed” includes the Journal of Economic Perspectives and Journal of Economic Literature, whose articles are commissioned and reviewed by editors, and the Brookings Papers on Economic Activity, a conference volume with discussants; a stricter reader may class these one step lower.</p>
+</section>
 
 <section>
   <div class="kicker violet">SOURCES — THE CENTREPIECE</div>
   <h2>Citation audit</h2>
-  <p class="lede">In a survey, the citations carry the verification weight: every avenue stands on its sources, so every source is checked against the primary work or triangulated through three or more independent citing works. Interested-party sources (vendor roadmaps, press releases) are marked REPORTED, not verified — the provenance is the point.</p>
+  <p class="lede">Every source the chapter cites, grouped by how it was read.</p>
   <table>
     <thead><tr><th>#</th><th>Reference</th><th>Status</th></tr></thead>
     <tbody id="cites"></tbody>
@@ -31,36 +30,185 @@ active: dossier.html
 
 <section>
   <div class="kicker coral">ADVERSARIAL REVIEW</div>
-  <h2>Red-team findings</h2>
-  <p class="lede">A hostile pass over the finished survey, published with it. Resolved findings were fixed before launch; open findings are stated as caveats in the avenues themselves.</p>
+  <h2>Findings</h2>
+  <p class="lede">Findings marked D were caught while drafting, when a second automated pass re-read the numbers that carry the argument. Findings marked R come from a hostile-referee pass by a fresh AI session that had not seen the chapter being written; where a referee finding was only partly fixed, the remainder is listed separately with a b. Findings marked O are open questions for the author or standing limits of this draft. Resolved findings were fixed in the text; open ones are stated as caveats in the chapter itself.</p>
 
-  <!-- RESOLVED FINDING EXAMPLE -->
   <details class="finding resolved">
-    <summary><span class="tag res">RESOLVED</span>DESCRIBE WHAT WAS CAUGHT AND FIXED</summary>
-    <div class="body">What was wrong, how it was found, what was corrected. The catch is the point — this is armor, not embarrassment. (For a survey, common catches: an avenue mislabeled ESTABLISHED on an interested-party source; a forecast missing its signpost; a REPORTED item stated without its mundane explanation.)</div>
+    <summary><span class="tag res">RESOLVED</span>D1 · The guaranteed-income trial's figures depend on the version</summary>
+    <div class="body">The two research notes disagreed (participation down 4.1 points versus 2.0). The second pass found the paper has been revised: the first version (July 2024) reported 2.0 points, about $1,500 a year and 1.3 to 1.4 hours a week; the current version reports 3.9 points, about $1,800 a year of income excluding transfers, and one to two hours a week. No version gives 4.1. Section 05 now uses the current version and says the first reported 2.0.</div>
   </details>
-
-  <!-- OPEN FINDING EXAMPLE -->
+  <details class="finding resolved">
+    <summary><span class="tag res">RESOLVED</span>D2 · The stimulus-check split was not in the paper's abstract</summary>
+    <div class="body">The abstract supports about 40% spent. The 30% saved and 30% used for debt, and the finding that cash-short households were not more likely to spend, come from the NBER Digest summary. Section 05 and the card now say so.</div>
+  </details>
+  <details class="finding resolved">
+    <summary><span class="tag res">RESOLVED</span>D3 · China's debt ratio was 304%, not 305%</summary>
+    <div class="body">The FRED vintage of 7 December 2026 gives 304.3% for the first quarter of 2026 and 303.8% for the second; values are revised between vintages. The text, card and check now say about 304% and a rise of 171 points.</div>
+  </details>
+  <details class="finding resolved">
+    <summary><span class="tag res">RESOLVED</span>D4 · Rhodium compared its estimate with a different official figure</summary>
+    <div class="body">Rhodium's 2.5–3.0% estimate, written in December 2025, was set against the 5.2% official figure for the first three quarters. The final official figure for the year is 5.0%. The text now says both.</div>
+  </details>
+  <details class="finding resolved">
+    <summary><span class="tag res">RESOLVED</span>D5 · The shipbuilding gain was gross profit, not profit</summary>
+    <div class="body">The 153 billion yuan in Barwick, Kalouptsidi and Zahur is the gain in gross profit (revenue less production costs). Their lifetime net-profit comparison, 2006 to 2050, differs by about 135 billion yuan. The text now says gross profits; the comparison with the 624 billion yuan cost still gives about a quarter.</div>
+  </details>
+  <details class="finding resolved">
+    <summary><span class="tag res">RESOLVED</span>D6 · The 16% reform figure is an illustration, not an estimate</summary>
+    <div class="body">Grier and Grier's abstract gives no percentage. The 16% is a worked example in the paper with assumed numbers ($6,000 starting income, 2% baseline growth). Section 02 and the card now call it that.</div>
+  </details>
+  <details class="finding resolved">
+    <summary><span class="tag res">RESOLVED</span>D7 · Smaller wording corrections</summary>
+    <div class="body">Chen, Chen, Hsieh and Song: their abstract says growth over 2010–16 was about 1.8 percentage points lower, not '1.8 points a year'. Zidar: the abstract says lower-income groups, not lower and middle. Chodorow-Reich, Zidar and Zwick: the 11% investment rise is a loose consensus of studies. Ring: published 2025, and the saving response is 3.76 kroner per krone of tax. Two DOIs were corrected (Chen et al.; Branstetter et al.).</div>
+  </details>
+  <details class="finding resolved">
+    <summary><span class="tag res">RESOLVED</span>R1 · CRITICAL · Landscape cards said ESTABLISHED over ledger rows that say OPEN-CAVEATED</summary>
+    <div class="body">All eight cards backed by peer-reviewed papers read only as abstracts are now OPEN-CAVEATED, matching the ledger, and the landscape lede says why. The AI card no longer mixes in the bank note and the working paper.</div>
+  </details>
+  <details class="finding resolved">
+    <summary><span class="tag res">RESOLVED</span>R2 · CRITICAL · China held to a different standard from the US</summary>
+    <div class="body">Section 03 dropped the unsourced 'both camps agree', now says liberalisation and faster growth coincided and that the cause is disputed, and gives China the same caveat as US period averages: catch-up slowing, the post-2008 slowdown in rich economies too, and a shrinking workforce. The section's closing line and the section 09 summary were rewritten to match.</div>
+  </details>
+  <details class="finding resolved">
+    <summary><span class="tag res">RESOLVED</span>R3 · CRITICAL · The market-side inequality estimate was cited only second-hand</summary>
+    <div class="body">Auten and Splinter (Journal of Political Economy 2024) now has its own card and is cited directly beside Piketty, Saez and Zucman. The opening 'the gains went mostly to the top' was replaced; the text now says both sets find a pre-tax rise and disagree on the after-tax one.</div>
+  </details>
+  <details class="finding resolved">
+    <summary><span class="tag res">RESOLVED</span>R4 · CRITICAL · 'Nobody has measured hoarding' was false</summary>
+    <div class="body">Section 05 now cites Indebted Demand (QJE 2021) and Bagchi and Svejnar (2015), who measured billionaire wealth and found only the politically connected kind went with slower growth. The claim is scoped to what this pass found, and the hypothesis card and H17 say the hoarding half is partly tested.</div>
+  </details>
+  <details class="finding resolved">
+    <summary><span class="tag res">RESOLVED</span>R5 · The conjecture's prediction did not test its judgement</summary>
+    <div class="body">T1 now says its prediction tests whether the hybrid turn lasts, not whether it is efficient, and that it does not separate T1 from the redistributive rival; section 09 names the labour-share signature in section 10 as what would. The tariff threshold is now 4% against about 1.5% in 2016, on the Penn Wharton definition, and the equity condition names four firms.</div>
+  </details>
+  <details class="finding resolved">
+    <summary><span class="tag res">RESOLVED</span>R6 · The prediction's odds were not stated</summary>
+    <div class="body">Section 09 now says the prediction's odds are roughly even by the chapter's own forecasts.</div>
+  </details>
+  <details class="finding resolved">
+    <summary><span class="tag res">RESOLVED</span>R7 · F1 credited strong productivity to the market-liberal view</summary>
+    <div class="body">F1 now says a true result is consistent with all three views, and its reasoning gives a base rate (the 2007–19 pace, the slowest since the 1970s) instead of the AI spread.</div>
+  </details>
+  <details class="finding resolved">
+    <summary><span class="tag res">RESOLVED</span>R8 · 'Outgrown every rich rival since 2019' was unsupported</summary>
+    <div class="body">The market-liberal rival now says the US outgrew the euro area and Japan per person in 2024 and 2025, which is what the IMF figures show.</div>
+  </details>
+  <details class="finding resolved">
+    <summary><span class="tag res">RESOLVED</span>R9 · The verdict on capital-account opening rested on a magazine article</summary>
+    <div class="body">Section 02 now calls the record disputed, says the IMF article is not peer-reviewed, and gives Henry's peer-reviewed review (JEL 2007) reading the evidence the other way.</div>
+  </details>
+  <details class="finding resolved">
+    <summary><span class="tag res">RESOLVED</span>R10 · Peer-reviewed evidence was missing on both sides</summary>
+    <div class="body">Added: Jakobsen, Jakobsen, Kleven and Zucman on Denmark's wealth tax; Barro 2000 and the IMF staff note by Ostry, Berg and Tsangarides on inequality and growth; Lane 2025 on Korea's industrial drive; Funke, Schularick and Trebesch 2023 on populism.</div>
+  </details>
+  <details class="finding resolved">
+    <summary><span class="tag res">RESOLVED</span>R11 · Grier and Grier was the only source tagged by its author's politics</summary>
+    <div class="body">The tag was removed. The second pass found the 16% in the paper itself, as a worked illustration with assumed numbers, and the text calls it that.</div>
+  </details>
+  <details class="finding resolved">
+    <summary><span class="tag res">RESOLVED</span>R12 · The ECB sentence added the dossier's inference</summary>
+    <div class="body">'Not to the American market model as such' was cut; the sentence now lists the ECB's own causes.</div>
+  </details>
+  <details class="finding resolved">
+    <summary><span class="tag res">RESOLVED</span>R13 · Mankiw was cited for a claim about regulation he does not make</summary>
+    <div class="body">Mankiw is now cited only for top incomes reflecting contributions, and Shleifer's review essay (JEL 2009) gives the classical-liberal reading of the 1980–2005 record.</div>
+  </details>
+  <details class="finding resolved">
+    <summary><span class="tag res">RESOLVED</span>R14 · 'No answer at the level of whole models' overreached</summary>
+    <div class="body">T1's judgement is now limited to mixed market economies and their proposed successors, and says the record on comprehensive central planning is one-sided.</div>
+  </details>
+  <details class="finding resolved">
+    <summary><span class="tag res">RESOLVED</span>R15 · Journal of Economic Perspectives and Brookings Papers called peer-reviewed without comment</summary>
+    <div class="body">The landscape lede and the audit trail now say that here 'peer-reviewed' includes these editor-reviewed and conference-refereed venues.</div>
+  </details>
+  <details class="finding resolved">
+    <summary><span class="tag res">RESOLVED</span>R16 · Working papers cited inline without a flag</summary>
+    <div class="body">Ostry et al. 2016, Cingano, and the two AI labour-market studies are now flagged as not peer-reviewed where they appear. The Mian, Straub and Sufi finding is now 'matched by', with the ordinary explanations (an accounting identity, ageing, asset prices) at equal weight.</div>
+  </details>
+  <details class="finding resolved">
+    <summary><span class="tag res">RESOLVED</span>R17 · China's share of the poverty fall was unsourced</summary>
+    <div class="body">Section 02 now gives the World Bank's figure, close to three-quarters at the older $1.90 line, with its own card.</div>
+  </details>
+  <details class="finding resolved">
+    <summary><span class="tag res">RESOLVED</span>R18 · Title and banner did not match</summary>
+    <div class="body">The banner now reads 'New rules for the next economy?'.</div>
+  </details>
+  <details class="finding resolved">
+    <summary><span class="tag res">RESOLVED</span>R19 · MAJOR · Neves et al. misreported</summary>
+    <div class="body">Section 05 and the card now say that after correcting for publication bias the effect is negative and larger in poorer countries, with cross-sections finding larger effects than panels.</div>
+  </details>
+  <details class="finding resolved">
+    <summary><span class="tag res">RESOLVED</span>R20 · Shipbuilding welfare accounting partial</summary>
+    <div class="body">Section 03 now says the paper also counts gains to ship buyers, most of them abroad, and the rival's line says domestic gross profit.</div>
+  </details>
+  <details class="finding resolved">
+    <summary><span class="tag res">RESOLVED</span>R21 · Swiss one-point cut outside the data</summary>
+    <div class="body">The text now says Swiss rates are well under one percent and the effect is scaled to one percentage point.</div>
+  </details>
+  <details class="finding resolved">
+    <summary><span class="tag res">RESOLVED</span>R22 · 'The slowdown is real' right after 2.3% above 2.2%</summary>
+    <div class="body">Section 04 now says the slowdown was real from about 2005 to 2019 and whether it has ended is open.</div>
+  </details>
+  <details class="finding resolved">
+    <summary><span class="tag res">RESOLVED</span>R23 · MAJOR · F3 baseline and threshold on different series</summary>
+    <div class="body">F3 and T1 now resolve on the Penn Wharton definition that produced the 7.1% baseline (calculated duties before refunds over customs value, from USITC DataWeb).</div>
+  </details>
+  <details class="finding resolved">
+    <summary><span class="tag res">RESOLVED</span>R24 · F2 mixed two measures</summary>
+    <div class="body">F2 now says Rhodium's 39% is its own calculation, that the World Bank's latest value was not checked, and why the threshold is set well above both; its probability rose to 85%.</div>
+  </details>
+  <details class="finding resolved">
+    <summary><span class="tag res">RESOLVED</span>R25 · H16 derived partly from an employment study</summary>
+    <div class="body">H16 now derives from the spending studies only.</div>
+  </details>
+  <details class="finding resolved">
+    <summary><span class="tag res">RESOLVED</span>R26 · Unnamed critics of abundance</summary>
+    <div class="body">The right-of-centre critique now cites Adler's review (Cato, Regulation, 2026), labelled as argument.</div>
+  </details>
+  <details class="finding resolved">
+    <summary><span class="tag res">RESOLVED</span>R27 · Degrowth alone given a quantitative put-down</summary>
+    <div class="body">The text now says the 561-study count is a finding about one literature and that no comparable count was found for the other frameworks.</div>
+  </details>
+  <details class="finding resolved">
+    <summary><span class="tag res">RESOLVED</span>R28 · Section 10 relied on an unchecked trial result</summary>
+    <div class="body">The trial's figures were checked in the second pass (D1) before the cost was kept.</div>
+  </details>
+  <details class="finding resolved">
+    <summary><span class="tag res">RESOLVED</span>R29 · 'Liquid assets predict spending better than income' was the dossier's inference</summary>
+    <div class="body">Section 05 and the card now say spending depends on cash to hand even after allowing for income.</div>
+  </details>
   <details class="finding">
-    <summary><span class="tag open">OPEN</span>DESCRIBE AN OPEN FINDING</summary>
-    <div class="body">What the risk is, why it's open, what would close it. If the author has made a deliberate choice to leave it open (per-claim waiver), state that here.</div>
+    <summary><span class="tag open">OPEN</span>R30 · The revised chapter has not had a second referee pass</summary>
+    <div class="body">Every fix above was made by the drafting session. A fresh referee has not checked that the fixes hold, or that the twelve sources added in revision are read fairly; they were read as abstracts.</div>
   </details>
-
-  <!-- Add more findings as needed. Use class="finding resolved" for fixed ones. -->
+  <details class="finding">
+    <summary><span class="tag open">OPEN</span>O1 · Doctrine question for the author: how to label official statistics and working papers</summary>
+    <div class="body">The constitution's REPORTED label was written for non-scientific sources. This chapter applies it to everything not peer-reviewed, including official statistics (BLS, IMF, BIS, China's statistics bureau) and NBER working papers, because they are not independently refereed. That is the stricter reading. The author may prefer a separate label for official statistics with published methods.</div>
+  </details>
+  <details class="finding">
+    <summary><span class="tag open">OPEN</span>O2 · Verification debt: most papers read only as abstracts</summary>
+    <div class="body">Of the peer-reviewed sources, almost all were read only as abstracts or summary pages, so their ledger status is OPEN-CAVEATED. A few numbers (Brandt et al., Barwick et al., Grier and Grier) were read from the body of the paper by the second pass. bls.gov and nber.org could not be reached directly from the cloud workspace; their pages were read through a fetch tool, sometimes as stored copies.</div>
+  </details>
+  <details class="finding">
+    <summary><span class="tag open">OPEN</span>O3 · Not covered</summary>
+    <div class="body">The chapter leaves aside climate, the welfare and freedom side of efficiency, Nordic productivity comparisons, and the evidence on gradual versus shock-therapy transitions. Each could change the balance between the conjecture and its rivals.</div>
+  </details>
 </section>
 
 <section>
   <div class="kicker teal">THE METHOD</div>
-  <h2>The Open Dossier pipeline</h2>
-  <p class="lede">The architecture that produced this record — reusable for every subsequent dossier.</p>
+  <h2>How this chapter was made</h2>
+  <p class="lede">What was actually done, in order, on 14 December 2026.</p>
   <ol class="phases">
-    <li><b>Prior-art reconnaissance</b><span>Extract candidate novelty claims; search each one, its components, and combinations; produce the established / adjacent / open table.</span></li>
-    <li><b>Claim ledger</b><span>Every claim typed — CITE, NUM, DERIV, NOVEL, EST, FORECAST — routed to its mandated verifier. A FORECAST's verifier is its dated, falsifiable signpost.</span></li>
-    <li><b>Drafting</b><span>Survey written against the open ledger. Reproducibility section and AI-assistance disclosure are mandatory.</span></li>
-    <li><b>Mechanical verification</b><span>Consistency checks recomputed by script; every citation checked. Fail = fix the paper, never the tolerance.</span></li>
-    <li><b>Adversarial review</b><span>Fresh AI sessions briefed as hostile referees. Findings published RESOLVED or OPEN.</span></li>
-    <li><b>Human review</b><span>Consistency and reality checks on end results. Per-claim waiver allowed — at exactly one price: the label tells the truth.</span></li>
-    <li><b>Publication</b><span>Repo live → GitHub Pages → Zenodo DOI (auto) → OpenTimestamps (auto) → community review via issues.</span></li>
+    <li><b>Question and reading</b><span>The author asked whether neoliberal market capitalism is still the most efficient model for the 21st century, given China's experiment, the US slowdown and current technology, and asked to push forward the theme of his earlier draft: that distributing wealth encourages spending while hoarding it weakens markets. The AI system read that as: test the theme as a hypothesis, set the market-liberal case beside it at equal weight, and ask what the evidence can and cannot settle. The author has not confirmed the framing.</span></li>
+    <li><b>Reading the earlier dossier</b><span>The drafting session read the author's June 2026 draft (dossier-econ-renewal) and its claim ledger, and carried forward only its hypothesis and its proposal, as provenance, not as evidence.</span></li>
+    <li><b>Five research passes</b><span>Five AI sub-sessions researched in parallel on 14 December 2026: the record of the market era; China's model; the US slowdown and US policy since 2021; distribution and demand; technology and the proposed new rules. Each tagged figures as measurements, estimates or opinions, recorded full source identities, and ended with what it could not verify. Their notes are in expedition/research_notes/.</span></li>
+    <li><b>Second pass on the load-bearing numbers</b><span>A sixth sub-session re-read thirty of the sources the argument rests on, from their own pages, and reported each figure as confirmed, corrected or unreachable. That pass produced the D-numbered findings.</span></li>
+    <li><b>Drafting against the ledger</b><span>The chapter was written with every claim given a ledger row and a label. Arithmetic was declared once in avenues.json and is recomputed by a script and by the console on the front page.</span></li>
+    <li><b>Mechanical gates</b><span>Typesetting, figure sealing, the numeric verifier, the edition, markdown and projection gates, the placeholder check and the test suite were run locally and passed, and the pages were loaded in a headless browser at phone and desktop widths.</span></li>
+    <li><b>Hostile referee</b><span>A fresh AI session, given the chapter, the ledger and the research notes and allowed to check sources, was asked to break it. A server restart interrupted it once; it resumed and returned 4 critical, 15 major and 10 minor findings, published above as R1 to R29.</span></li>
+    <li><b>Revision</b><span>The drafting session checked the identities of the twelve sources the referee or the revision added, rewrote the passages the referee had broken, relabelled the landscape, rewrote the conjecture's prediction and the forecasts, and re-ran every gate. The revised chapter has not had a second referee pass.</span></li>
+    <li><b>Human review</b><span>Not yet done. The author reviews by consistency and reality checks on end results; until he has, every label on this dossier is an AI system's label.</span></li>
   </ol>
 </section>
 
@@ -80,7 +228,8 @@ active: dossier.html
   table{width:100%;border-collapse:collapse;font-size:13.5px;background:var(--card)}
   th,td{text-align:left;padding:8px 10px;border-bottom:1px solid var(--line);vertical-align:top}
   th{font-family:var(--mono);font-size:11px;letter-spacing:.1em;text-transform:uppercase;color:var(--ink2)}
-  td.st{font-family:var(--mono);font-size:11.5px;white-space:nowrap}
+  td.st{font-family:var(--mono);font-size:11.5px}
+  td{overflow-wrap:anywhere}
   td.st.v{color:var(--pass)}
   td.st.fl{color:var(--open)}
   td.st.rp{color:var(--coral)}
@@ -120,24 +269,455 @@ active: dossier.html
 <!--/slot:head_extra-->
 <!--slot:cites-->
 <script>
-// ---------------------------------------------------------------
-// CITATION TABLE — fill in your references here.
-// Format: ["KEY", "Author(s) — Venue, volume, page (year)", "STATUS"]
-// STATUS codes: "V" = verified primary, "T" = triangulated,
-//               "F" = flagged, "R" = REPORTED (interested-party /
-//               not independently reproduced — provenance, not a pass)
-// ---------------------------------------------------------------
 const cites = [
-  ["REF1", "Author et al. — Journal Vol, Page (Year)", "V"],
-  ["REF2", "Author et al. — Journal Vol, Page (Year)", "T"],
-  ["REF5", "Vendor roadmap / press release (Year)", "R"],
-  // add all your references here
+ [
+  "easterly1995",
+  "Easterly and Fischer (1995) — “The Soviet Economic Decline”, World Bank Economic Review 9(3), 341–371 (1995), doi:10.1093/wber/9.3.341",
+  "F"
+ ],
+ [
+  "easterly2001",
+  "Easterly (2001) — “The Lost Decades: Developing Countries’ Stagnation in Spite of Policy Reform 1980–1998”, Journal of Economic Growth 6(2), 135–157 (2001), doi:10.1023/A:1011378507540",
+  "F"
+ ],
+ [
+  "costinot2018",
+  "Costinot and Rodríguez-Clare (2018) — “The US Gains from Trade: Valuation Using the Demand for Foreign Factor Services”, Journal of Economic Perspectives 32(2), 3–24 (2018), doi:10.1257/jep.32.2.3",
+  "F"
+ ],
+ [
+  "megginson2001",
+  "Megginson and Netter (2001) — “From State to Market: A Survey of Empirical Studies on Privatization”, Journal of Economic Literature 39(2), 321–389 (2001), doi:10.1257/jel.39.2.321",
+  "F"
+ ],
+ [
+  "piketty2018",
+  "Piketty, Saez and Zucman (2018) — “Distributional National Accounts: Methods and Estimates for the United States”, Quarterly Journal of Economics 133(2), 553–609 (2018), doi:10.1093/qje/qjx043",
+  "F"
+ ],
+ [
+  "zhu2012",
+  "Zhu (2012) — “Understanding China’s Growth: Past, Present, and Future”, Journal of Economic Perspectives 26(4), 103–124 (2012), doi:10.1257/jep.26.4.103",
+  "F"
+ ],
+ [
+  "clark2020",
+  "Clark, Pinkovskiy and Sala-i-Martin (2020) — “China’s GDP growth may be understated”, China Economic Review 62, 101243 (2020), doi:10.1016/j.chieco.2018.10.010",
+  "F"
+ ],
+ [
+  "parker2013",
+  "Parker, Souleles, Johnson and McClelland (2013) — “Consumer Spending and the Economic Stimulus Payments of 2008”, American Economic Review 103(6), 2530–2553 (2013), doi:10.1257/aer.103.6.2530",
+  "F"
+ ],
+ [
+  "autor2020",
+  "Autor, Dorn, Katz, Patterson and Van Reenen (2020) — “The Fall of the Labor Share and the Rise of Superstar Firms”, Quarterly Journal of Economics 135(2), 645–709 (2020), doi:10.1093/qje/qjaa004",
+  "F"
+ ],
+ [
+  "deloecker2020",
+  "De Loecker, Eeckhout and Unger (2020) — “The Rise of Market Power and the Macroeconomic Implications”, Quarterly Journal of Economics 135(2), 561–644 (2020), doi:10.1093/qje/qjz041",
+  "F"
+ ],
+ [
+  "basu2019",
+  "Basu (2019) — “Are Price-Cost Markups Rising in the United States? A Discussion of the Evidence”, Journal of Economic Perspectives 33(3), 3–22 (2019), doi:10.1257/jep.33.3.3",
+  "F"
+ ],
+ [
+  "brynjolfsson2025",
+  "Brynjolfsson, Li and Raymond (2025) — “Generative AI at Work”, Quarterly Journal of Economics 140(2), 889–942 (2025), doi:10.1093/qje/qjae044",
+  "F"
+ ],
+ [
+  "noy2023",
+  "Noy and Zhang (2023) — “Experimental evidence on the productivity effects of generative artificial intelligence”, Science 381(6654), 187–192 (2023), doi:10.1126/science.adh2586",
+  "F"
+ ],
+ [
+  "acemoglu2020",
+  "Acemoglu and Restrepo (2020) — “Robots and Jobs: Evidence from US Labor Markets”, Journal of Political Economy 128(6), 2188–2244 (2020), doi:10.1086/705716",
+  "F"
+ ],
+ [
+  "lange1936",
+  "Lange (1936–37) — “On the Economic Theory of Socialism”, Review of Economic Studies 4(1), 53–71 and 4(2), 123–142 (1936–37), doi:10.2307/2967604",
+  "F"
+ ],
+ [
+  "hayek1945",
+  "Hayek (1945) — “The Use of Knowledge in Society”, American Economic Review 35(4), 519–530 (1945), https://www.jstor.org/stable/1809376",
+  "F"
+ ],
+ [
+  "martinelli2025",
+  "Martinelli (2025) — “An agent-based approach to the limits of economic planning”, AI & Society 40, 3391–3403 (2025), doi:10.1007/s00146-024-02078-9",
+  "F"
+ ],
+ [
+  "mankiw2013",
+  "Mankiw (2013) — “Defending the One Percent”, Journal of Economic Perspectives 27(3), 21–34 (2013), doi:10.1257/jep.27.3.21",
+  "F"
+ ],
+ [
+  "savin2024",
+  "Savin and van den Bergh (2024) — “Reviewing studies of degrowth: Are claims matched by data, methods and policy analysis?”, Ecological Economics 226, 108324 (2024), doi:10.1016/j.ecolecon.2024.108324",
+  "F"
+ ],
+ [
+  "funke2023",
+  "Funke, Schularick and Trebesch (2023) — “Populist Leaders and the Economy”, American Economic Review 113(12), 3249–3288 (2023), doi:10.1257/aer.20202045",
+  "F"
+ ],
+ [
+  "henry2007",
+  "Henry (2007) — “Capital Account Liberalization: Theory, Evidence, and Speculation”, Journal of Economic Literature 45(4), 887–935 (2007), doi:10.1257/jel.45.4.887",
+  "F"
+ ],
+ [
+  "auten2024",
+  "Auten and Splinter (2024) — “Income Inequality in the United States: Using Tax Data to Measure Long-Term Trends”, Journal of Political Economy 132(7), 2179–2227 (2024), doi:10.1086/728741",
+  "F"
+ ],
+ [
+  "lane2025",
+  "Lane (2025) — “Manufacturing Revolutions: Industrial Policy and Industrialization in South Korea”, Quarterly Journal of Economics 140(3), 1683–1741 (2025), doi:10.1093/qje/qjaf025",
+  "F"
+ ],
+ [
+  "indebted2021",
+  "Mian, Straub and Sufi (2021) — “Indebted Demand”, Quarterly Journal of Economics 136(4), 2243–2307 (2021), doi:10.1093/qje/qjab007",
+  "F"
+ ],
+ [
+  "barro2000",
+  "Barro (2000) — “Inequality and Growth in a Panel of Countries”, Journal of Economic Growth 5(1), 5–32 (2000), doi:10.1023/A:1009850119329",
+  "F"
+ ],
+ [
+  "bagchi2015",
+  "Bagchi and Svejnar (2015) — “Does wealth inequality matter for growth? The effect of billionaire wealth, income distribution, and poverty”, Journal of Comparative Economics 43(3), 505–530 (2015), doi:10.1016/j.jce.2015.04.002",
+  "F"
+ ],
+ [
+  "jakobsen2020",
+  "Jakobsen, Jakobsen, Kleven and Zucman (2020) — “Wealth Taxation and Wealth Accumulation: Theory and Evidence from Denmark”, Quarterly Journal of Economics 135(1), 329–388 (2020), doi:10.1093/qje/qjz032",
+  "F"
+ ],
+ [
+  "shleifer2009",
+  "Shleifer (2009) — “The Age of Milton Friedman”, Journal of Economic Literature 47(1), 123–135 (2009), doi:10.1257/jel.47.1.123",
+  "F"
+ ],
+ [
+  "grier2021",
+  "Grier and Grier (2021) — “The Washington Consensus Works: Causal Effects of Reform, 1970–2015”, Journal of Comparative Economics 49(1), 59–72 (2021), doi:10.1016/j.jce.2020.09.001",
+  "FS"
+ ],
+ [
+  "acemoglu2016",
+  "Acemoglu, Autor, Dorn, Hanson and Price (2016) — “Import Competition and the Great US Employment Sag of the 2000s”, Journal of Labor Economics 34(S1), S141–S198 (2016), doi:10.1086/682384",
+  "FS"
+ ],
+ [
+  "adh2021",
+  "Autor, Dorn and Hanson (2021) — “On the Persistence of the China Shock”, Brookings Papers on Economic Activity, Fall 2021, 381–476, doi:10.1353/eca.2022.0005",
+  "FS"
+ ],
+ [
+  "karabarbounis2014",
+  "Karabarbounis and Neiman (2014) — “The Global Decline of the Labor Share”, Quarterly Journal of Economics 129(1), 61–103 (2014), doi:10.1093/qje/qjt032",
+  "FS"
+ ],
+ [
+  "brandt2022",
+  "Brandt, Litwack, Mileva, Wang, Zhang and Zhao (2022) — “Recent Productivity Trends in China: Evidence from Macro- and Firm-Level Data”, China: An International Journal 20(1), 93–113 (2022), doi:10.1353/chn.2022.0004",
+  "FS"
+ ],
+ [
+  "chen2019",
+  "Chen, Chen, Hsieh and Song (2019) — “A Forensic Examination of China’s National Accounts”, Brookings Papers on Economic Activity, Spring 2019, 77–141, doi:10.1353/eca.2019.0001",
+  "FS"
+ ],
+ [
+  "barwick2025",
+  "Barwick, Kalouptsidi and Zahur (2025) — “Industrial Policy Implementation: Empirical Evidence from China’s Shipbuilding Industry”, Review of Economic Studies 92(6), 3611–3648 (2025), doi:10.1093/restud/rdaf011",
+  "FS"
+ ],
+ [
+  "branstetter2023",
+  "Branstetter, Li and Ren (2023) — “Picking Winners? Government Subsidies and Firm Productivity in China”, Journal of Comparative Economics 51(4), 1186–1199 (2023), doi:10.1016/j.jce.2023.06.004",
+  "FS"
+ ],
+ [
+  "juhasz2024",
+  "Juhász, Lane and Rodrik (2024) — “The New Economics of Industrial Policy”, Annual Review of Economics 16, 213–242 (2024), doi:10.1146/annurev-economics-081023-024638",
+  "FS"
+ ],
+ [
+  "fagereng2021",
+  "Fagereng, Holm and Natvik (2021) — “MPC Heterogeneity and Household Balance Sheets”, American Economic Journal: Macroeconomics 13(4), 1–54 (2021), doi:10.1257/mac.20190211",
+  "FS"
+ ],
+ [
+  "zidar2019",
+  "Zidar (2019) — “Tax Cuts for Whom? Heterogeneous Effects of Income Tax Changes on Growth and Employment”, Journal of Political Economy 127(3), 1437–1472 (2019), doi:10.1086/701424",
+  "FS"
+ ],
+ [
+  "forbes2000",
+  "Forbes (2000) — “A Reassessment of the Relationship between Inequality and Growth”, American Economic Review 90(4), 869–887 (2000), doi:10.1257/aer.90.4.869",
+  "FS"
+ ],
+ [
+  "neves2016",
+  "Neves, Afonso and Silva (2016) — “A Meta-Analytic Reassessment of the Effects of Inequality on Growth”, World Development 78, 386–400 (2016), doi:10.1016/j.worlddev.2015.10.038",
+  "FS"
+ ],
+ [
+  "crz2024",
+  "Chodorow-Reich, Zidar and Zwick (2024) — “Lessons from the Biggest Business Tax Cut in US History”, Journal of Economic Perspectives 38(3), 61–88 (2024), doi:10.1257/jep.38.3.61",
+  "FS"
+ ],
+ [
+  "brulhart2022",
+  "Brülhart, Gruber, Krapf and Schmidheiny (2022) — “Behavioral Responses to Wealth Taxes: Evidence from Switzerland”, American Economic Journal: Economic Policy 14(4), 111–150 (2022), doi:10.1257/pol.20200258",
+  "FS"
+ ],
+ [
+  "ring2024",
+  "Ring (2025) — “Wealth Taxation and Household Saving: Evidence from Assessment Discontinuities in Norway”, Review of Economic Studies 92(5), 3375–3402 (2025), doi:10.1093/restud/rdae100",
+  "FS"
+ ],
+ [
+  "jones2022",
+  "Jones and Marinescu (2022) — “The Labor Market Impacts of Universal and Permanent Cash Transfers: Evidence from the Alaska Permanent Fund”, American Economic Journal: Economic Policy 14(2), 315–340 (2022), doi:10.1257/pol.20190299",
+  "FS"
+ ],
+ [
+  "acemoglu2025",
+  "Acemoglu (2025) — “The Simple Macroeconomics of AI”, Economic Policy 40(121), 13–58 (2025), doi:10.1093/epolic/eiae042",
+  "FS"
+ ],
+ [
+  "williamson1999",
+  "Williamson (1999) — “What Should the World Bank Think about the Washington Consensus?”, Peterson Institute for International Economics, 1 Jul 1999, https://www.piie.com/commentary/speeches-papers/what-should-world-bank-think-about-washington-consensus",
+  "R"
+ ],
+ [
+  "gerstle2022",
+  "Gerstle (2022) — The Rise and Fall of the Neoliberal Order: America and the World in the Free Market Era, Oxford University Press, 2022, ISBN 9780197519646",
+  "R"
+ ],
+ [
+  "rodrik2023",
+  "Rodrik (2023) — “On Productivism”, Harvard Kennedy School Faculty Research Working Paper RWP23-012, March 2023, https://www.hks.harvard.edu/publications/productivism",
+  "R"
+ ],
+ [
+  "alikhan2026",
+  "Ali-Khan (2026), the author's own earlier working draft — Dossier Econ-Renewal, working draft, June 2026, https://github.com/m4gr4th34/dossier-econ-renewal",
+  "R"
+ ],
+ [
+  "rasmussen2015",
+  "Løkke Rasmussen (2015), as reported by the Copenhagen Post — “No socialists under the mattress, says Danish PM”, Copenhagen Post, 2 Nov 2015, https://cphpost.dk/2015-11-02/news/no-socialists-under-the-mattress-says-danish-pm",
+  "R"
+ ],
+ [
+  "ostry2016",
+  "Ostry, Loungani and Furceri (2016) — “Neoliberalism: Oversold?”, Finance & Development 53(2), IMF, June 2016, https://www.imf.org/external/pubs/ft/fandd/2016/06/ostry.htm",
+  "R"
+ ],
+ [
+  "bls2014",
+  "US Bureau of Labor Statistics (2014) — “What can labor productivity tell us about the U.S. economy?”, Beyond the Numbers 3(12), BLS, 2014, https://www.bls.gov/opub/btn/volume-3/what-can-labor-productivity-tell-us-about-the-us-economy.htm",
+  "R"
+ ],
+ [
+  "nbs2026",
+  "National Bureau of Statistics of China (2026) — Statistical Communiqué of the People’s Republic of China on the 2025 National Economic and Social Development, 28 Feb 2026, https://www.stats.gov.cn/english/PressRelease/202602/t20260228_1962661.html",
+  "R"
+ ],
+ [
+  "ifr2026",
+  "International Federation of Robotics (2026) — World Robotics, China press release, 24 Sep 2026, https://ifr.org/downloads/press_docs/EN-2026-SEP-24-IFR_Press_Release_WR-CHINA.pdf",
+  "R"
+ ],
+ [
+  "iea2026",
+  "International Energy Agency (2026) — Energy Technology Perspectives 2026, manufacturing and trade chapter, https://www.iea.org/reports/energy-technology-perspectives-2026/energy-technology-manufacturing-and-trade",
+  "R"
+ ],
+ [
+  "barwick2025b",
+  "Barwick, Kwon, Li and Zahur (2025) — “Drive Down the Cost: Learning by Doing and Government Policies in the Global EV Battery Industry”, NBER Working Paper 33378, 2025, https://www.nber.org/papers/w33378",
+  "R"
+ ],
+ [
+  "fernald2024",
+  "Fernald, Li, Meisenbacher and Yalcin (2024) — “Productivity During and Since the Pandemic”, FRBSF Economic Letter 2024-31, 25 Nov 2024, https://frbsf.org/research-and-insights/publications/economic-letter/2024/11/productivity-during-and-since-pandemic/",
+  "R"
+ ],
+ [
+  "ecb2024",
+  "Andersson and others (European Central Bank, 2024) — “The post-pandemic recovery – why is the euro area growing more slowly than the United States?”, ECB Economic Bulletin 4/2024, 19 Jun 2024, https://www.ecb.europa.eu/press/economic-bulletin/focus/2024/html/ecb.ebbox202404_01~3ceb83e0e4.en.html",
+  "R"
+ ],
+ [
+  "fp2026",
+  "Foreign Policy (2026) — “The Companies the U.S. Government Now Owns a Piece Of”, Foreign Policy, 14 Jan 2026, https://foreignpolicy.com/2026/01/14/trump-state-capitalism-equity-stakes-list-companies/",
+  "R"
+ ],
+ [
+  "antitrust2026",
+  "US federal court rulings, 2024–2026, as reported in the press — US v. Google, D.D.C. 1:20-cv-03010; US v. Google (ad tech), E.D. Va.; FTC v. Meta, D.D.C.; NPR, 18 Nov 2025, https://www.npr.org/2025/11/18/nx-s1-5495626/meta-ftc-instagram-whatsapp-antitrust-ruling ; TechCrunch, 2 Sep 2026",
+  "R"
+ ],
+ [
+  "aghion2024",
+  "Aghion and Bunel (2024) — “AI and Growth: Where Do We Stand?”, June 2024, https://www.frbsf.org/wp-content/uploads/AI-and-Growth-Aghion-Bunel.pdf",
+  "R"
+ ],
+ [
+  "goldman2023",
+  "Hatzius, Briggs, Kodnani and Pierdomenico (Goldman Sachs, 2023) — “The Potentially Large Effects of Artificial Intelligence on Economic Growth”, Goldman Sachs Global Economics Analyst, 26 Mar 2023",
+  "R"
+ ],
+ [
+  "canaries2026",
+  "Brynjolfsson, Chandar and Chen (2026) — “Canaries in the Coal Mine? Six Facts about the Recent Employment Effects of Artificial Intelligence”, Stanford Digital Economy Lab, Aug 2025, revised Aug 2026, https://digitaleconomy.stanford.edu/app/uploads/2026/08/Canaries_August2026.pdf",
+  "R"
+ ],
+ [
+  "humlum2025",
+  "Humlum and Vestergaard (2025) — “Large Language Models, Small Labor Market Effects”, NBER Working Paper 33777, 2025, https://www.nber.org/papers/w33777",
+  "R"
+ ],
+ [
+  "mazzucato2021",
+  "Mazzucato (2021) — Mission Economy: A Moonshot Guide to Changing Capitalism, Allen Lane, 2021, ISBN 9780241419731",
+  "R"
+ ],
+ [
+  "mccloskey2020",
+  "McCloskey and Mingardi (2020) — The Myth of the Entrepreneurial State, American Institute for Economic Research, 2020, ISBN 9781630692032",
+  "R"
+ ],
+ [
+  "acemoglu2023",
+  "Acemoglu and Johnson (2023) — Power and Progress: Our Thousand-Year Struggle Over Technology and Prosperity, PublicAffairs, 2023, ISBN 9781541702530",
+  "R"
+ ],
+ [
+  "klein2025",
+  "Klein and Thompson (2025) — Abundance, Avid Reader Press, 2025, ISBN 9781668023488",
+  "R"
+ ],
+ [
+  "korinek2024",
+  "Korinek and Suh (2024) — “Scenarios for the Transition to AGI”, NBER Working Paper 32255, 2024, https://www.nber.org/papers/w32255",
+  "R"
+ ],
+ [
+  "worldbank2022",
+  "World Bank and the Development Research Center of China's State Council (2022) — Four Decades of Poverty Reduction in China: Drivers, Insights for the World, and the Way Ahead, World Bank, 2022, doi:10.1596/978-1-4648-1877-6",
+  "R"
+ ],
+ [
+  "ostry2014",
+  "Ostry, Berg and Tsangarides (IMF staff, 2014) — “Redistribution, Inequality, and Growth”, IMF Staff Discussion Note SDN/14/02, February 2014, https://www.imf.org/external/pubs/ft/sdn/2014/sdn1402.pdf",
+  "R"
+ ],
+ [
+  "adler2026",
+  "Adler (2026), book review in Regulation (Cato Institute) — “Book review: Abundance”, Regulation, Summer 2026, https://www.cato.org/regulation/summer-2026/book-review-abundance",
+  "R"
+ ],
+ [
+  "worldbank2023",
+  "Mahler, Yonzan, Lakner and others (World Bank, 2023) — “Progress and challenges in ending extreme poverty”, World Bank Data Blog, 12 Jul 2023, https://blogs.worldbank.org/en/opendata/progress-challenges-ending-extreme-poverty",
+  "RS"
+ ],
+ [
+  "gale2023",
+  "Gale, Sabelhaus and Thorpe (Brookings, 2023) — “Measuring income inequality: A primer on the debate”, Brookings Institution, 21 Dec 2023, https://www.brookings.edu/articles/measuring-income-inequality-a-primer-on-the-debate",
+  "RS"
+ ],
+ [
+  "bis2026",
+  "Bank for International Settlements (2026), via the St. Louis Fed — BIS total credit statistics, series QCNCAM770A, FRED, Federal Reserve Bank of St. Louis, read 14 Dec 2026, https://fred.stlouisfed.org/series/QCNCAM770A",
+  "RS"
+ ],
+ [
+  "rhodium2025",
+  "Rosen, Wright, Melton and Smith (Rhodium Group, 2025) — “China’s Economy: Rightsizing 2025, Looking Ahead to 2026”, Rhodium Group, 22 Dec 2025, https://rhg.com/wp-content/uploads/2025/12/Chinas-Economy-Rightsizing-2025-Looking-Ahead-to-2026.pdf",
+  "RS"
+ ],
+ [
+  "rhodium2024",
+  "Rhodium Group (2024) — “No Quick Fixes: China’s Long-Term Consumption Growth”, Rhodium Group, 18 Jul 2024, https://rhg.com/research/no-quick-fixes-chinas-long-term-consumption-growth",
+  "RS"
+ ],
+ [
+  "bls2026",
+  "US Bureau of Labor Statistics (2026) — “Productivity and Costs, Third Quarter 2026, Revised”, BLS, 8 Dec 2026, https://www.bls.gov/news.release/archives/prod2_12082026.htm",
+  "RS"
+ ],
+ [
+  "imf2026",
+  "International Monetary Fund (2026) — World Economic Outlook, October 2026, Statistical Annex and chapter 1, https://www.imf.org/-/media/files/publications/weo/2026/october/english/ch1.pdf",
+  "RS"
+ ],
+ [
+  "pwbm2026",
+  "Penn Wharton Budget Model (2026) — “Effective Tariff Rates and Revenues (Updated October 14, 2026)”, PWBM, https://budgetmodel.wharton.upenn.edu/p/2026-10-14-effective-tariff-rates-and-revenues-updated-october-14-2026/",
+  "RS"
+ ],
+ [
+  "erten2026",
+  "Erten, Stiglitz and Verhoogen (2026) — “Employment Impacts of the CHIPS Act”, NBER Working Paper 34625, 2026, https://www.nber.org/papers/w34625",
+  "RS"
+ ],
+ [
+  "wuliu2026",
+  "Wu and Liu (2026) — “Where the CHIPS Fall”, Federal Reserve Bank of Boston Working Paper 26-12, 31 Aug 2026",
+  "RS"
+ ],
+ [
+  "mian2020",
+  "Mian, Straub and Sufi (2020) — “The Saving Glut of the Rich”, NBER Working Paper 26941, 2020, https://www.nber.org/papers/w26941",
+  "RS"
+ ],
+ [
+  "auclert2018",
+  "Auclert and Rognlie (2018) — “Inequality and Aggregate Demand”, NBER Working Paper 24280, 2018, https://www.nber.org/papers/w24280",
+  "RS"
+ ],
+ [
+  "coibion2020",
+  "Coibion, Gorodnichenko and Weber (2020) — “How Did U.S. Consumers Use Their Stimulus Payments?”, NBER Working Paper 27693, 2020, doi:10.3386/w27693; summary: “Most Stimulus Payments Were Saved or Applied to Debt”, NBER Digest, Oct 2020, https://www.nber.org/digest/oct20/most-stimulus-payments-were-saved-or-applied-debt",
+  "RS"
+ ],
+ [
+  "cingano2014",
+  "Cingano (OECD, 2014) — “Trends in Income Inequality and its Impact on Economic Growth”, OECD Social, Employment and Migration Working Paper 163, 2014, doi:10.1787/5jxrjncwxv6j-en",
+  "RS"
+ ],
+ [
+  "vivalt2024",
+  "Vivalt, Rhodes, Bartik, Broockman, Krause and Miller (2024) — “The Employment Effects of a Guaranteed Income: Experimental Evidence from Two U.S. States”, NBER Working Paper 32719, July 2024, revised 2025, doi:10.3386/w32719",
+  "RS"
+ ]
 ];
 const lab = {
-  V: ["VERIFIED — primary source", "v"],
-  T: ["VERIFIED — triangulated \u00d73", "v"],
-  F: ["FLAGGED — check before submission", "fl"],
-  R: ["REPORTED — interested party, not independent", "rp"]
+  V:  ["VERIFIED — primary, automated read", "v"],
+  S:  ["VERIFIED — primary, read twice", "v"],
+  F:  ["FLAGGED — abstract, summary or copy only", "fl"],
+  FS: ["FLAGGED — abstract or summary only; numbers read twice", "fl"],
+  R:  ["REPORTED — official statistics, working paper, firm, book or press", "rp"],
+  RS: ["REPORTED — as above; numbers read twice", "rp"]
 };
 document.getElementById('cites').innerHTML = cites.map((c, i) =>
   '<tr><td>' + (i+1) + '</td><td>' + c[1] + '</td>' +

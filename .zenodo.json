@@ -1,11 +1,29 @@
 {
-  "title": "DOSSIER NNN — @@TITLE@@",
-  "creators": [{"name": "@@NAME@@", "affiliation": "@@AFFILIATION@@"}],
-  "description": "@@ABSTRACT@@. An Open Dossier publication: executable claims under CI, published adversarial review, auto-DOI and auto-timestamped releases.",
+  "title": "Dossier Econ-Renewal-002 — New Rules for the Next Economy? Market Capitalism, China’s Experiment and the Spending Question",
+  "creators": [
+    {
+      "name": "Ali-Khan, Irfan",
+      "affiliation": "Independent Researcher",
+      "orcid": "0009-0008-9685-8197"
+    }
+  ],
+  "description": "Is the market capitalism of 1980–2016 still the most efficient economic model for the 21st century? A survey of the evidence on the market era's record, China's state-directed growth, the US slowdown and policy turn, and technology's effect on market structure, with a direct test of the hypothesis that distributing income and wealth raises spending while concentrated wealth weakens markets. One conjecture, two rival views of equal standing, three dated forecasts. Working draft. An Open Dossier publication: executable claims under CI, published adversarial review, auto-DOI and auto-timestamped releases.",
   "upload_type": "publication",
   "publication_type": "preprint",
   "access_right": "open",
   "license": "cc-by-4.0",
-  "keywords": ["open dossier", "verified open research", "@@FIELD@@"],
-  "communities": [{"identifier": "open-dossier"}]
+  "keywords": [
+    "open dossier",
+    "verified open research",
+    "political economy",
+    "economic growth",
+    "inequality",
+    "industrial policy",
+    "China"
+  ],
+  "communities": [
+    {
+      "identifier": "open-dossier"
+    }
+  ]
 }

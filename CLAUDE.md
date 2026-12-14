@@ -127,16 +127,20 @@ labeled one is not.**
   resolves it true or refuted.
 
 ## What this project is
-The strategy room for **Dossier [NNN / short-name]: [ONE-LINE TOPIC]**.
+The strategy room for **Dossier Econ-Renewal-002 — New Rules for the Next Economy? Is the market capitalism of 1980–2016 still the most efficient economic model, given China's experiment, the US slowdown and today's technology; and does distributing wealth raise spending while concentrated wealth weakens markets?**
 Connected repo: this synced repository. The dossier's two reading
 surfaces (the self-explaining front door and the audit trail), its manuscript, its
 verification script, and its claim ledger all live here.
 
 ## Standing context (edit per dossier)
-- [List this dossier's open claims by ledger id.]
-- [List current open red-team findings.]
-- [Note anything a fresh session must know: the topic's sensitivities, the
-  key prior work, the boldest claims and exactly how they're labeled.]
+- Shape: survey with one central conjecture. Chapter 1 (`index.html`, `editions/index.source.html`) is a WORKING DRAFT produced by an AI system in one session on 2026-12-14. **The author has not reviewed it.** No release, no DOI; chapters are living pages, as in dossier-BTC-001. It succeeds the author's June 2026 draft, `m4gr4th34/dossier-econ-renewal`, cited only as provenance (`Q6`).
+- The author's request: push forward the theme "distributing wealth encourages market spending, while wealth hoarding reduces market forces" and ask whether neoliberal capitalism is still the most efficient model. The framing (test the theme as a hypothesis, the market-liberal case at equal weight) is the AI system's reading, not yet confirmed by him.
+- Open claims: `H1` (the author's spending hypothesis, OPEN-UNVERIFIED: part (a) holds for cash-short households, contested at macro scale; part (b) measured only in parts). `T1` (the instrument conjecture, OPEN-UNVERIFIED: a judgement scoped to mixed market economies and proposed successors, plus a 2030 prediction that tests the persistence of the US hybrid turn, not its efficiency). `T2` (two rivals, market-liberal and redistributive, at least as well supported; say so wherever T1 appears). `X1` EXPLORATORY-CONJECTURE in section 10 only (broad capital ownership as a demand rule if AI cuts labour's share); nothing may depend on it. `F1`–`F3` FORECASTS drafted by AI, NOT adopted by the author; they resolve on BLS, World Bank WDI and USITC DataWeb data.
+- Labels: peer-reviewed sources here were read only as abstracts or summaries, so their rows and landscape cards are OPEN-CAVEATED. "Peer-reviewed" includes JEP, JEL and BPEA (stated in the audit trail). Official statistics, working papers, research firms, books of argument, court outcomes via the press, and the author's earlier draft are REPORTED. Doctrine question for the author (`O1`): whether official statistics with published methods deserve their own label.
+- Red-team state: one hostile-referee pass (fresh AI session, 2026-12-14) returned 4 critical, 15 major and 10 minor findings (R1–R29), all fixed and published in the audit trail; `R30` (no second referee pass) is open. Second-pass number check produced D1–D7.
+- Sensitivities: politically contested topic. Keep the market-liberal and redistributive cases at equal weight, attribute advocacy sources in place without tagging any one source by its politics, and give the ordinary explanation beside every reported figure. Not investment or policy advice.
+- Known source issues: the guaranteed-income trial's figures differ by paper version (D1); China's debt ratio is revised between FRED vintages (D3); China's official statistics are contested in both directions.
+- Differs from the template: `verification/verify_numbers.py`, the `evalClaim` block in `skin/edition.html` and `figures/qcwall.js` are vendored from dossier-BTC-001 (which vendored them from dossier-EUV-001, with two local figure fixes). `editions/index.source.html` carries a `head_extra` slot so figures scroll sideways on phones. `editions/lineage.source.html` lists the chapters statically. The template showroom pages were removed at spawn; `template-sync.json` records the template commit.
 
 ## Geography (three layers)
 1. **GitHub = the truth.** The synced repo is the canonical state.

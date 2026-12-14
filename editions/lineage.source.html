@@ -1,5 +1,5 @@
 <!--edition
-eyebrow: An Open Dossier · <b>NNN</b>
+eyebrow: An Open Dossier · <b>Econ-Renewal-002</b>
 title: The lineage
 byline: Every chapter of this dossier — each a sealed, DOI'd release, readable in full. The work as it grew.
 active: lineage.html
@@ -48,7 +48,14 @@ chrome: index
 <!--/slot:head_extra-->
 <!--slot:body-->
 <main>
-  <p class="intro">The timeline reads oldest to newest — Chapter 1 first, each a sealed, DOI-bearing release. The working draft is the living frontier at the foot of the list: the current editions, which become the next chapter when sealed.</p>
+  <p class="intro">This dossier is written one chapter at a time, and each chapter is its own page. The chapters are living pages: none is sealed and none carries a DOI, so that what a later chapter learns can correct an earlier one. Chapter 1 is a working draft produced by an AI system and not yet reviewed by the author. Every change is in the repository's history. The dossier succeeds the author's earlier working draft on American economic renewal (dossier-econ-renewal, June 2026), which remains in its own repository.</p>
+  <ol class="lineage" id="living">
+    <li>
+      <div class="ch-title">New rules for the next economy? Market capitalism, China's experiment and the spending question<span class="ch-draft-badge">living page · no DOI · open</span></div>
+      <p class="ch-summary">The survey. What the market era of 1980 to 2016 delivered, what China's state-directed growth shows and cannot show, how real the American slowdown is, and a direct test of the idea that spreading wealth raises spending while concentrated wealth weakens markets. One conjecture, two rival views of equal standing, and three dated forecasts.</p>
+      <div class="ch-meta"><a class="ch-read" href="index.html">Read Chapter 1 →</a></div>
+    </li>
+  </ol>
   <ol class="lineage" id="lineage"></ol>
 </main>
 <!--/slot:body-->
@@ -183,7 +190,7 @@ chrome: index
     p.className = 'lineage-loaderr';
     p.appendChild(document.createTextNode('Sealed chapters couldn’t be loaded here — '));
     var a = document.createElement('a');
-    a.href = 'https://github.com/YOURUSER/YOURREPO/releases';
+    a.href = 'https://github.com/m4gr4th34/dossier-Econ-Renewal-002/releases';
     a.target = '_blank'; a.rel = 'noopener';
     a.textContent = 'view releases on the repository →';
     p.appendChild(a);
@@ -192,7 +199,8 @@ chrome: index
 
   function render(chs){
     chs.forEach(function(c){ ol.appendChild(sealed(c)); });  // sealed chapters oldest-first: Ch1..ChN, counter 1..N top-down
-    ol.appendChild(draftHead());                             // the living frontier — ALWAYS at the foot, no number
+    // DOSSIER-LOCAL (Econ-Renewal-002, following BTC-001 and EUV-001): the chapters are living pages listed statically above, so no synthetic
+    // working-draft entry is appended here. This list stays for sealed releases, should the author ever make one.
   }
 
   fetch('lineage.json').then(function(r){ return r.json(); }).then(function(d){
