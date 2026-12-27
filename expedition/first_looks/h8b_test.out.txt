@@ -1,0 +1,12 @@
+rows: 305   countries: 141   by decade: {1985: 56, 1995: 113, 2005: 136}
+income cut-offs (2011 dollars per person): poorest third below 4157, richest third above 11725
+rows in poorest third: 102   richest third: 102
+P1 gini slope, all rows (points of yearly growth per Gini point)     -0.0245  (-0.0555 to +0.0051)
+P2 interaction gini x log income                                     +0.0597  (+0.0288 to +0.0884)
+P3 gini slope, poorest third                                         -0.0729  (-0.1351 to -0.0095)
+P4 gini slope, richest third                                         -0.0181  (-0.0749 to +0.0467)
+
+P1 MET: the interval for the overall slope includes zero.
+P2 MET: interaction +0.0597, interval excludes zero.
+P3 MET: slope in the poorest third is -0.0729.
+P4 NOT MET: slope in the richest third is -0.0181.

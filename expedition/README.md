@@ -22,3 +22,9 @@ The notes are kept as they were written. The chapter uses the corrected figures.
 
 - The two notes disagree on the size of the labour-supply effect in the OpenResearch guaranteed-income trial (Vivalt et al. 2024). The chapter uses the figures the second pass confirmed.
 - Note 4 says the brief's "QJE 2021" citation for "The Saving Glut of the Rich" belongs to its companion paper, "Indebted Demand". The chapter cites the working paper.
+
+## First looks at claims (added after the chapter was drafted)
+
+Short tests of single ledger rows on public data, each with its predictions written before the result. They are run once by an AI system and unchecked, and they change neither the chapter nor the ledger.
+
+- `first_looks/H8b_inequality_and_growth.md` (26 December 2026): ledger row `H8b`, inequality and growth, on three later decades of data; with what the cited author found in his 2008 update and what later studies report.
