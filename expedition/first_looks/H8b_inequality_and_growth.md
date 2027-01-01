@@ -57,13 +57,41 @@ These were found in one evening's search. The list is not a literature review, a
 
 The pooled average of the last study lies inside the interval for P1 above.
 
+## A further check, 1 January 2027
+
+Run once by an AI system on 1 January 2027, on the same 305 rows. Six predictions, the drafter's probability for each, the pass marks and the rule for what would sink the first look were written into `h8b_further_check.py` before any of its results were seen. It asks three ordinary questions: is the income pattern carried by the former Eastern-bloc countries, by one decade, or by differences between countries that vanish when each country is compared only with itself?
+
+| Prediction (probability given beforehand) | Result | Outcome |
+|---|---|---|
+| F1 (0.65): without the 28 former Eastern-bloc countries (55 rows), the interaction stays above zero and its interval excludes zero | +0.0450 (+0.0119 to +0.0771) | met |
+| F2 (0.55): leaving out each decade in turn, the same holds all three times | +0.0672, +0.0594, +0.0441; lower ends +0.0322, +0.0197, +0.0156 | met |
+| F3 (0.45): decade by decade, the slope in that decade's poorest third is below zero | -0.0422, -0.0675, -0.0450 (no single decade's interval excludes zero) | met |
+| F4 (0.35): within countries (an effect for each of the 110 countries with two or more rows), the slope in the poorer half is below zero | +0.0295 (-0.0451 to +0.1070) | not met |
+| F5 (0.70): the income at which the fitted slope crosses zero lies between 3,000 and 30,000 dollars per person (2011 dollars) | 9,874 (6,121 to 17,480) | met |
+| F6 (0.85): without the former Eastern bloc, the richest third still shows no positive slope that can be told from zero | -0.0362 (-0.0904 to +0.0702) | met |
+
+Five of six met; 3.55 were expected from the probabilities. By the rule fixed beforehand (F1 and F2 both met) the first look stands on this check: the income pattern is not carried by the former Eastern bloc or by any one decade. The drafter's own bet, that F4 would fail, held.
+
+What F4 shows is the limit of the finding. Across countries, the more unequal poor countries grew more slowly. Within a country, over at most three readings, a change in its own inequality went with no change in growth that could be told from zero, in the poorer half or the richer half (+0.0222, -0.0955 to +0.1345). So the pattern is one between countries. It is not evidence that a given poor country would be expected to grow faster if its inequality fell.
+
+Three things read on the same day, each through an automated reader, bear on this:
+
+- Barro (2008), read a third time: three-stage least squares across countries and periods, with no effect for each country; the crossing is put at 11,900 dollars of 2000. The crossing here, 9,874 dollars of 2011, is in a different year's dollars and from a different income series, so the two are near each other and not the same number.
+- Brueckner and Lederman (2018), working-paper version: the model (their equation 3) has an effect for every country and every period, so it rests on changes within countries. Their least-squares estimates (their Table 5) carry the same sign pattern as their instrumented ones. We conjecture that part of the disagreement in sign between the 2000 pattern and the 2018 one is this difference between comparing countries and following each one; nothing here establishes it.
+- Capretti and Tonni (2026), its meta-regression (their Table 3): estimates with country effects are more positive than others (+0.1265, standard error 0.0112), cross-section estimates more negative (-0.0674, standard error 0.0168), and estimates from high-income samples less negative (+0.0239, standard error 0.0089).
+
+Kraay (2015) was also read past its abstract: it re-runs three of the four studies it names (the fourth could not be reproduced as published), and Barro's studies are not among them.
+
 ## What this does and does not show
 
 - It does not test causation, and it cannot confirm or refute the 2000 study, whose method it does not reproduce.
 - It is consistent with a relation that is negative in poor countries and absent in rich ones, which is also where the 2008 update and the 2026 pooled study point. Other methods (the 2018 study) give the opposite pattern.
+- The further check narrows it: the relation is seen between countries and is not seen within them.
 - A suggested change to the chapter, not made here: where the chapter says inequality went with faster growth in rich countries (Barro 2000), add that the author's 2008 update found little evidence for that half, and that later studies disagree on sign. That decision is the author's.
 
 ## Files
 
 - `h8b_test.py`: the script as run, with the predictions and pass marks in its header. It reads its two data files from a local folder; download them from the two repositories named above.
 - `h8b_test.out.txt`: its output, unedited.
+- `h8b_further_check.py`: the further check as run on 1 January 2027, with its predictions, probabilities and pass marks in its header. Same two data files.
+- `h8b_further_check.out.txt`: its output, unedited.

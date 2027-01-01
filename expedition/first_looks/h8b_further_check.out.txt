@@ -1,0 +1,24 @@
+rows: 305   countries: 141   by decade: {1985: 56, 1995: 113, 2005: 136}
+former Eastern-bloc countries in the rows: 28 countries, 55 rows; rows without them: 250
+countries with two or more rows: 110 (poorer half 55, richer half 55; dividing line 5466 dollars)
+F1 interaction, without the former Eastern bloc         +0.0450  (+0.0119 to +0.0771)
+F2 interaction, 1985-1995 left out                      +0.0672  (+0.0322 to +0.1001)
+F2 interaction, 1995-2005 left out                      +0.0594  (+0.0197 to +0.1006)
+F2 interaction, 2005-2015 left out                      +0.0441  (+0.0156 to +0.0721)
+F3 poorest third, 1985-1995                             -0.0422  (-0.2250 to +0.0893)
+F3 poorest third, 1995-2005                             -0.0675  (-0.1469 to +0.0121)
+F3 poorest third, 2005-2015                             -0.0450  (-0.1689 to +0.0544)
+F4 within countries, poorer half                        +0.0295  (-0.0451 to +0.1070)
+   within countries, richer half (reference)            +0.0222  (-0.0955 to +0.1345)
+F5 income where the slope crosses zero (dollars)           9874  (6121 to 17480)
+F6 richest third, without the former Eastern bloc       -0.0362  (-0.0904 to +0.0702)
+share of resamples with a crossing: 1.000
+
+F1 MET: interaction +0.0450, lower end +0.0119.
+F2 MET: lower ends +0.0322, +0.0197, +0.0156.
+F3 MET: slopes -0.0422, -0.0675, -0.0450.
+F4 NOT MET: slope +0.0295.
+F5 MET: crossing at 9874 dollars.
+F6 MET: lower end -0.0904.
+met: 5 of 6 (expected 3.55)
+THE FIRST LOOK STANDS on this check: F1 and F2 are both met.
